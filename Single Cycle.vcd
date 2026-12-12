@@ -1,0 +1,191 @@
+$date
+	Sat Dec 12 15:13:14 2026
+$end
+$version
+	Icarus Verilog
+$end
+$timescale
+	1s
+$end
+$scope module single_cycle_top_tb $end
+$var reg 1 ! clk $end
+$var reg 1 " rst $end
+$scope module sct $end
+$var wire 1 ! clk $end
+$var wire 1 " rst $end
+$var wire 1 # RegWrite $end
+$var wire 32 $ ReadData [31:0] $end
+$var wire 32 % RD_Instr [31:0] $end
+$var wire 32 & RD1_Top [31:0] $end
+$var wire 32 ' PC_top [31:0] $end
+$var wire 32 ( PCPlus4 [31:0] $end
+$var wire 32 ) Imm_Ext_Top [31:0] $end
+$var wire 32 * AluResult [31:0] $end
+$var wire 3 + AluControl_top [2:0] $end
+$scope module alu $end
+$var wire 32 , a_and_b [31:0] $end
+$var wire 32 - a_or_b [31:0] $end
+$var wire 1 . carry $end
+$var wire 32 / not_b [31:0] $end
+$var wire 1 0 overflow $end
+$var wire 1 1 zero $end
+$var wire 32 2 sum [31:0] $end
+$var wire 32 3 result [31:0] $end
+$var wire 1 4 negative $end
+$var wire 32 5 mux [31:0] $end
+$var wire 1 6 cout $end
+$var wire 32 7 B [31:0] $end
+$var wire 3 8 AluControl [2:0] $end
+$var wire 32 9 A [31:0] $end
+$upscope $end
+$scope module cu $end
+$var wire 1 : Branch $end
+$var wire 1 ; ResultSrc $end
+$var wire 3 < funct3 [2:0] $end
+$var wire 7 = funct7 [6:0] $end
+$var wire 7 > op [6:0] $end
+$var wire 1 # RegWrite $end
+$var wire 1 ? Memwrite $end
+$var wire 2 @ ImmSrc [1:0] $end
+$var wire 1 A AluSrc $end
+$var wire 2 B AluOp [1:0] $end
+$var wire 3 C AluControl [2:0] $end
+$scope module ad $end
+$var wire 3 D funct3 [2:0] $end
+$var wire 7 E funct7 [6:0] $end
+$var wire 7 F op [6:0] $end
+$var wire 2 G concatenation [1:0] $end
+$var wire 2 H AluOp [1:0] $end
+$var wire 3 I AluControl [2:0] $end
+$upscope $end
+$scope module md $end
+$var wire 1 J PCSrc $end
+$var wire 1 ; ResultSrc $end
+$var wire 7 K op [6:0] $end
+$var wire 1 L zero $end
+$var wire 1 M branch $end
+$var wire 1 N Result $end
+$var wire 1 # RegWrite $end
+$var wire 1 ? Memwrite $end
+$var wire 2 O ImmSrc [1:0] $end
+$var wire 1 A AluSrc $end
+$var wire 2 P AluOp [1:0] $end
+$upscope $end
+$upscope $end
+$scope module dm $end
+$var wire 32 Q A [31:0] $end
+$var wire 32 R WD [31:0] $end
+$var wire 1 S WE $end
+$var wire 1 ! clk $end
+$var wire 1 " rst $end
+$var wire 32 T RD [31:0] $end
+$upscope $end
+$scope module im $end
+$var wire 1 " rst $end
+$var wire 32 U RD [31:0] $end
+$var wire 32 V A [31:0] $end
+$upscope $end
+$scope module pc $end
+$var wire 1 ! clk $end
+$var wire 1 " rst $end
+$var wire 32 W PC_NEXT [31:0] $end
+$var reg 32 X PC [31:0] $end
+$upscope $end
+$scope module pca $end
+$var wire 32 Y a [31:0] $end
+$var wire 32 Z b [31:0] $end
+$var wire 32 [ c [31:0] $end
+$upscope $end
+$scope module rg $end
+$var wire 5 \ A1 [4:0] $end
+$var wire 5 ] A2 [4:0] $end
+$var wire 5 ^ A3 [4:0] $end
+$var wire 32 _ WD3 [31:0] $end
+$var wire 1 ` WE3 $end
+$var wire 1 ! clk $end
+$var wire 1 " rst $end
+$var wire 32 a RD2 [31:0] $end
+$var wire 32 b RD1 [31:0] $end
+$upscope $end
+$scope module sx $end
+$var wire 32 c In [31:0] $end
+$var wire 32 d Imm_Ext [31:0] $end
+$upscope $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+$comment Show the parameter values. $end
+$dumpall
+$end
+#0
+$dumpvars
+b0 d
+b0 c
+b0 b
+b0 a
+z`
+bx _
+bz ^
+bz ]
+b0 \
+bx [
+b100 Z
+bx Y
+bx X
+bx W
+bx V
+b0 U
+bx T
+zS
+bz R
+b0 Q
+b0 P
+b0 O
+0N
+0M
+zL
+b0 K
+0J
+b0 I
+b0 H
+b0z G
+b0 F
+bz E
+bz D
+b0 C
+b0 B
+0A
+b0 @
+0?
+b0 >
+bz =
+bz <
+z;
+z:
+b0 9
+b0 8
+b0 7
+06
+b0 5
+04
+b0 3
+b0 2
+11
+00
+b11111111111111111111111111111111 /
+0.
+b0 -
+b0 ,
+b0 +
+b0 *
+b0 )
+bx (
+bx '
+b0 &
+b0 %
+bx $
+0#
+0"
+x!
+$end
+#150

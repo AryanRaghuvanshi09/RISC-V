@@ -1,0 +1,11 @@
+module main_decoder(input [6:0] op,input zero,output ResultSrc,RegWrite,PCSrc,AluSrc, Memwrite,output [1:0] ImmSrc,AluOp);
+ wire branch;
+ assign RegWrite=(op==7'b0000011 || op==7'b0110011)?1'b1:1'b0;
+ assign ImmSrc=(op==7'b0100011)?2'b01:(op==7'b1100011)?2'b10:2'b00;
+ assign AluSrc=(op==7'b0000011 || op==7'b0100011)?1'b1:1'b0;
+ assign Memwrite=(op==7'b0100011)?1'b1:1'b0;
+ assign Result=(op==7'b0000011)?1'b1:1'b0;
+ assign branch=(op==7'b1100011)?1'b1:1'b0;
+ assign PCSrc=zero & branch;
+ assign AluOp=(op==7'b0110011)?2'b10:(op==7'b1100011)?2'b01:2'b00;
+endmodule;
